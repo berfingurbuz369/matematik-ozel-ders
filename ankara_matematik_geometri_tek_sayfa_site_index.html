@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ankara Matematik Geometri Özel Ders</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    :root {
+      --orange: #ff6600;
+      --green: #2e8b57;
+      --white: #ffffff;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: var(--white);
+      color: #333;
+    }
+    header {
+      background: linear-gradient(45deg, var(--orange), var(--green));
+      color: var(--white);
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 { font-size: 2rem; margin: 0; }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover { color: yellow; }
+    section { padding: 3rem 1rem; text-align: center; }
+    h2 { color: var(--green); margin-bottom: 1rem; }
+    .btn {
+      background: var(--orange);
+      color: var(--white);
+      padding: 0.7rem 1.2rem;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: transform 0.3s;
+      display: inline-block;
+      margin-top: 1rem;
+    }
+    .btn:hover { transform: scale(1.1); }
+
+    /* Fiyat tablosu */
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .price-card {
+      background: #f9f9f9;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 2rem;
+      transition: transform 0.3s;
+    }
+    .price-card:hover { transform: translateY(-5px); }
+    .price-card h3 { color: var(--orange); margin-bottom: 0.5rem; }
+    .price-card p { margin: 0.5rem 0; }
+    .price {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--green);
+      margin: 1rem 0;
+    }
+
+    footer {
+      background: var(--green);
+      color: var(--white);
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header data-aos="fade-down">
+    <h1>Ankara Matematik & Geometri Özel Ders</h1>
+    <p>5 yıllık deneyim • Online & Yüz Yüze • Ortaokul & Lise</p>
+    <nav>
+      <a href="#hakkinda">Hakkımda</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#fiyatlar">Fiyatlar</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <section id="hakkinda" data-aos="fade-up">
+    <h2>Hakkımda</h2>
+    <p>Ankara Üniversitesi mezunuyum, 5 yıllık özel ders tecrübem var. LGS, TYT ve AYT sınavlarına hazırlıkta öğrencilere hem online hem yüz yüze destek oluyorum.</p>
+  </section>
+
+  <section id="hizmetler" data-aos="fade-up">
+    <h2>Hizmetler</h2>
+    <p>Matematik ve Geometri derslerinde öğrencilerime birebir destek veriyor, sınavlara hazırlıkta eksiklerini kapatmalarına yardımcı oluyorum.</p>
+  </section>
+
+  <section id="fiyatlar" data-aos="fade-up">
+    <h2>Fiyatlandırma</h2>
+    <div class="pricing">
+      <div class="price-card animate__animated animate__fadeInUp">
+        <h3>LGS Hazırlık</h3>
+        <p>Ortaokul seviyesinde matematik özel ders</p>
+        <p class="price">₺300 / saat</p>
+        <a href="https://wa.me/905012516474" class="btn">Ders Al</a>
+      </div>
+      <div class="price-card animate__animated animate__fadeInUp animate__delay-1s">
+        <h3>TYT Matematik</h3>
+        <p>Üniversiteye hazırlık için matematik özel ders</p>
+        <p class="price">₺350 / saat</p>
+        <a href="https://wa.me/905012516474" class="btn">Ders Al</a>
+      </div>
+      <div class="price-card animate__animated animate__fadeInUp animate__delay-2s">
+        <h3>AYT Matematik & Geometri</h3>
+        <p>Üniversiteye hazırlık ileri düzey matematik & geometri</p>
+        <p class="price">₺400 / saat</p>
+        <a href="https://wa.me/905012516474" class="btn">Ders Al</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="iletisim" data-aos="fade-up">
+    <h2>İletişim</h2>
+    <p>Telefon: <a href="tel:+905012516474">0501 251 64 74</a></p>
+    <p>Email: <a href="mailto:berfingurbuz369@gmail.com">berfingurbuz369@gmail.com</a></p>
+    <a href="https://wa.me/905012516474" class="btn">WhatsApp ile İletişim</a>
+    <form action="mailto:berfingurbuz369@gmail.com" method="post" enctype="text/plain" style="margin-top:1rem;">
+      <input type="text" name="ad" placeholder="Adınız" required><br><br>
+      <input type="email" name="email" placeholder="E-posta" required><br><br>
+      <textarea name="mesaj" placeholder="Mesajınız" required></textarea><br><br>
+      <button type="submit" class="btn">Gönder</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Berfin Gürbüz Akar - Ankara Matematik & Geometri Özel Ders</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000 });
+  </script>
+</body>
+</html>
